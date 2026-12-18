@@ -1,6 +1,6 @@
 # Staff_Record_Management_System
 
 
-//model->person,staff
+//model->(A)person,staff
 //service->staffservice
 //ui->gui
